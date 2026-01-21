@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SummerHit | Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">SummerHit</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="category.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+<div></div>
+    <main>
+        <section class="hero-section">
+            <h2>Summer Feelings</h2>
+            <p>Embrace the sun with our premium accessories.</p>
+            <a href="category.html" class="btn-main">Explore Collection</a>
+        </section>
+
+        <div class="banner-container">
+            <img src="images/summer-banner.jpg" alt="Summer Collection Banner" class="full-width-banner">
+        </div>
+
+        <section class="features">
+            <div class="feature-item">
+                <i class="fas fa-shipping-fast"></i>
+                <h4>Fast Shopping</h4>
+                <p>To all cities</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-lock"></i>
+                <h4>Secure Payment</h4>
+                <p>100% safe transactions</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-medal"></i>
+                <h4>High Quality</h4>
+                <p>Premium summer gear</p>
+            </div>
+        </section>
+    </main>
+
+   <footer>
+    <div class="footer-logo">SummerHit</div>
+    
+    <div class="footer-center-content">
+        <div class="copyright">&copy; 2026 SummerHit Store</div>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-x"></i></a>
+        </div>
+    </div>
+    
+    <div style="width: 100px;"></div> 
+</footer>
+
+</body>
+</html>

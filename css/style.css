@@ -1,0 +1,296 @@
+
+
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fdfaf5;
+    color: #445c70;
+    overflow-x: hidden; 
+}
+
+
+header {
+    background-color: #ffffff;
+    padding: 15px 5%; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #e5b49e;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 800;
+    color: #445c70;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #738262;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #dd8b5c;
+}
+
+.hero-section {
+    
+    background-image: linear-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.2)), 
+                      url('../images/summer-banner.jpg');
+    background-size: cover;     
+    background-position: center;  
+    background-repeat: no-repeat;
+    width: 100%;                
+    height: 80vh;               
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0;
+}
+
+.hero-section h2 {
+    font-size: 4rem;
+    color: #445c70;
+    margin: 0;
+    text-shadow: 2px 2px 10px rgba(255, 255, 255, 0.8); 
+}
+
+.hero-section p {
+    font-size: 1.5rem;
+    color: #445c70;
+    font-weight: 500;
+}
+
+.banner-container {
+    display: none;
+}
+
+.banner-container {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    line-height: 0;
+}
+
+.full-width-banner {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 80px 5%;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.feature-item i {
+    font-size: 3rem;
+    color: #dd8b5c;
+    margin-bottom: 20px;
+}
+
+.feature-item h4 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.shop-container {
+    display: flex;
+    padding: 40px 5%;
+    gap: 20px; 
+}
+
+aside {
+    flex: 0.8; 
+    background-color: var(--peach);
+    padding: 25px;
+    border-radius: 12px;
+    height: fit-content;
+}
+
+aside h3 {
+    margin-top: 0;
+    border-bottom: 2px solid #dd8b5c;
+    padding-bottom: 15px;
+}
+
+aside ul {
+    list-style: none;
+    padding: 0;
+}
+
+aside ul li {
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    cursor: pointer;
+    font-weight: 600;
+}
+
+aside ul li:hover {
+    color: white;
+}
+
+.main-products {
+    flex: 3; 
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 25px;
+}
+.product-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    text-align: center;
+    border-bottom: 6px solid #f0cc7f;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.price {
+    color: #dd8b5c;
+    font-weight: bold;
+    font-size: 1.4rem;
+    display: block;
+    margin: 15px 0;
+}
+
+.card-box {
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+    max-width: 450px;
+    margin: 80px auto;
+    text-align: center;
+    border-top: 8px solid #dd8b5c;
+}
+
+.card-box input, .card-box textarea {
+    width: 100%;
+    padding: 15px;
+    margin: 15px 0;
+    border: 1px solid #e5b49e;
+    border-radius: 10px;
+    box-sizing: border-box;
+    background: #fdfaf5;
+}
+
+.btn-main {
+    
+    background-color: #dd8b5c; 
+    color: white; 
+    
+   
+    display: inline-block; 
+    padding: 12px 35px; 
+    text-decoration: none; 
+    border-radius: 50px; 
+    
+   
+    font-weight: bold;
+    font-size: 18px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+    transition: 0.3s ease;
+}
+
+.btn-main:hover {
+    background-color: #445c70; 
+    transform: translateY(-3px); 
+}
+
+.btn-action {
+    width: 100%;
+    background-color: #445c70;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-action:hover {
+    background-color: #dd8b5c;
+}
+
+footer {
+    background-image: linear-gradient(rgba(68, 92, 112, 0.8), rgba(68, 92, 112, 0.8)), 
+                      url('../images/summer-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.footer-logo {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.social-links a {
+    color: #f0cc7f; /* Sand color for icons */
+    margin-left: 20px;
+    font-size: 22px;h
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: white;
+    transform: scale(1.2);
+}
+
+/* تجاوب التصميم للموبايل */
+@media (max-width: 768px) {
+    header { flex-direction: column; text-align: center; }
+    nav ul { margin-top: 15px; }
+    .shop-container { flex-direction: column; }
+    .hero-section h2 { font-size: 2.5rem; }
+    footer { flex-direction: column; gap: 15px; text-align: center; }
+}
